@@ -10,9 +10,9 @@
 2. `usermod -aG sudo richard`
 * some of the frequently used docker commands you have been exposed to.  
 
-`docker ps`: lists all of the active containers
-`docker images`: list all of the downloaded images on the system
-`docker run`: starts a container
-`docker stop`: stops a container
+* `docker ps`: lists all of the active containers
+* `docker images`: list all of the downloaded images on the system
+* `docker run`: starts a container
+* `docker stop`: stops a container
 
 
