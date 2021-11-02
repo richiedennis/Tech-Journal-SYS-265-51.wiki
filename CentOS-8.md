@@ -1,11 +1,11 @@
 ## How to install Cockpit on CentOS8:
 
-`sudo yum install cockpit -y`
-`sudo systemctl enable cockpit`
-`sudo systemctl start cockpit`
-`sudo firewall-cmd --permanent --add-service=cockpit`
-`sudo firewall-cmd --add-port=9090/tcp --permanent`
-`sudo firewall-cmd --reload`
+* `sudo yum install cockpit -y`
+* `sudo systemctl enable cockpit`
+* `sudo systemctl start cockpit`
+* `sudo firewall-cmd --permanent --add-service=cockpit`
+* `sudo firewall-cmd --add-port=9090/tcp --permanent`
+* `sudo firewall-cmd --reload`
 
 ## Join Ansible2 to the domain:
 
