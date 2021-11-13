@@ -16,9 +16,16 @@ To begin, you have to update on the packages on your ubuntu systems to make sure
 * `sudo apt install vim curl wget zip git -y`
 * `sudo apt install build-essential autoconf automake gdb git libffi-dev zlib1g-dev libssl-dev -y`
 
-Because of the version of Ubuntu we are using, we will wget the newest seaweed repository.
+Because of the version of Ubuntu we are using, we will wget the newest seaweed repository and extract it.
 
 * `wget https://github.com/chrislusf/seaweedfs/releases/download/2.77/linux_amd64.tar.gz`
+* `tar xf linux_amd64.tar.gz`
+
+You can verify it works by running the following command:
+
+* `./weed version`
+
+
 
 
 ## Pros & Cons
