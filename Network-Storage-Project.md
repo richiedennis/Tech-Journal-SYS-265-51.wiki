@@ -12,7 +12,13 @@
 ### Installation
 To begin, you have to update on the packages on your ubuntu systems to make sure they are the recent version.
 
-`sudo apt update`
-`sudo apt install vim curl wget zip git -y`
-`sudo apt install build-essential autoconf automake gdb git libffi-dev zlib1g-dev libssl-dev -y`
+* `sudo apt update`
+* `sudo apt install vim curl wget zip git -y`
+* `sudo apt install build-essential autoconf automake gdb git libffi-dev zlib1g-dev libssl-dev -y`
+
+Because of the version of Ubuntu we are using, we will wget the newest seaweed repository.
+
+* `wget https://github.com/chrislusf/seaweedfs/releases/download/2.77/linux_amd64.tar.gz`
+
+
 ## Pros & Cons
