@@ -9,5 +9,10 @@
 | ubuntu02 | 10.0.5.31 | volume server 1 |
 | ubuntu03 | 10.0.5.32 | volume server 2 |
 ## Build Documentation
+### Installation
+To begin, you have to update on the packages on your ubuntu systems to make sure they are the recent version.
 
+`sudo apt update`
+`sudo apt install vim curl wget zip git -y`
+`sudo apt install build-essential autoconf automake gdb git libffi-dev zlib1g-dev libssl-dev -y`
 ## Pros & Cons
