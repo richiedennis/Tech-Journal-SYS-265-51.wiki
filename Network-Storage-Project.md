@@ -25,6 +25,14 @@ You can verify it works by running the following command:
 
 * `./weed version`
 
+### Setting up the master and volume server
+
+Run the following command to start the master server:
+* `./weed master &`
+
+Run the command below to set up a volume server:
+* `./weed volume -dir="/home/champuser/seaweedshare" -max=10 -mserver="10.0.5.30:9333" -port=8081`
+
 
 
 
