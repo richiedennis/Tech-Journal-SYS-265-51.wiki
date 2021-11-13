@@ -1,5 +1,5 @@
 ## High-Level Architecture:
-
+![](file:///C:/Users/Owner/Desktop/Capture.PNG)
 ## Components of Storage System
 | Hostname | Network Address | Info |
 | --- | --- | -- |
