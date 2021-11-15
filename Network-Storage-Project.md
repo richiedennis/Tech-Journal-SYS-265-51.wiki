@@ -24,12 +24,13 @@ Because of the version of Ubuntu we are using, we will wget the newest seaweed r
 You can verify it works by running the following command:
 
 * `./weed version`
+![](https://github.com/richiedennis/Tech-Journal-SYS-265-51/blob/master/Capture1.PNG)
 
 ### Setting up the master and volume server
 
 Run the following command to start the master server:
 * `./weed master &`
-
+![](https://github.com/richiedennis/Tech-Journal-SYS-265-51/blob/master/Capture2.PNG)
 Run the command below to set up a volume server:
 * `./weed volume -dir="/home/champuser/seaweedshare" -max=10 -mserver="10.0.5.30:9333" -port=8081`
 
