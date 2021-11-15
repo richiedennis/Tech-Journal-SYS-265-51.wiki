@@ -36,6 +36,8 @@ Run the following command to start the master server:
 Run the command below to set up a volume server:
 * `./weed volume -dir="/home/champuser/seaweedshare" -max=10 -mserver="10.0.5.30:9333" -port=8081`
 
+**After all that is done you should be able to use your Windows 10 box to browse to SeaweedFS on port 9333!**
+
 
 
 
