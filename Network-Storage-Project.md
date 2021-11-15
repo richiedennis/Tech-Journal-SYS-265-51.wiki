@@ -38,7 +38,7 @@ Run the command below to set up a volume server:
 
 **After all that is done you should be able to use your Windows 10 box to browse to SeaweedFS on port 9333!**
 
-
+![](https://github.com/richiedennis/Tech-Journal-SYS-265-51/blob/master/54829781-13ff5880-4caf-11e9-83e5-915b139a4519.png)
 
 
 ## Pros & Cons
