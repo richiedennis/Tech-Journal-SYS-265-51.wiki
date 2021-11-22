@@ -8,5 +8,4 @@ Welcome to the Tech-Journal-SYS-265-51 wiki!
 * [[CentOS 8]]
 * [[Network Storage Project]]
 * [[AD GPO]]
-
-* [[Tech Jounral Help]]
+* [[Final Group Project]]
