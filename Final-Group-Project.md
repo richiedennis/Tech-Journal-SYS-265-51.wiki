@@ -4,16 +4,16 @@
 
 | VM Name  | LAN IP | Description |
 | ---------| ------ | ----------- |
-| FW1      | 172.16.1.2 |
-| docker   | 172.16.1.5 |
-| DHCP1    | 172.16.1.10 |
-| DHCP2    | 172.16.1.11 |
-| DC1      | 
-| DC2      |
-| MGMT1    |
-| W1       |
-| W2       |
-| MGMT2    |
+| FW1      | 172.16.1.2 | PFSense Firewall |
+| docker   | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
+| DHCP1    | 172.16.1.10 | Centos 7
+| DHCP2    | 172.16.1.11 | Centos 7
+| DC1      | 172.16.1.12 | Server 2019 Core
+| DC2      | 172.16.1.13 | Server 2019 Core
+| MGMT1    | 172.16.1.14 | Server 2019 GUI
+| W1       | 172.16.1.100 | Windows 10
+| W2       | 172.16.1.150 | Windows 10
+| MGMT2    | 
 | DFS1     |
 | DFS2     |
-| util     |
+| util     | 172.16.1.15 |
