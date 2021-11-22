@@ -4,7 +4,7 @@
 
 | Requirement  | Description | Test |
 | -------------| ------------| -----|
-| 1   | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.| PFSense Firewall |
+| 1   | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.| [[1]], [[2]], [[3]],[[4]]|
 | docker   | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
 | DHCP1    | 172.16.1.10 | Centos 7
 | DHCP2    | 172.16.1.11 | Centos 7
