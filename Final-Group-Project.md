@@ -5,7 +5,7 @@
 | VM Name  | LAN IP | Description |
 | ---------| ------ | ----------- |
 | [[FW1]]      | 172.16.1.2 | PFSense Firewall |
-| [[Docker]]  | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
+| [[DockerVM]]  | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
 | [[DHCP1]]   | 172.16.1.10 | Centos 7
 | [[DHCP2]]    | 172.16.1.11 | Centos 7
 | [[DC1]]      | 172.16.1.12 | Server 2019 Core
