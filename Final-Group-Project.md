@@ -13,7 +13,7 @@
 | MGMT1    | 172.16.1.14 | Server 2019 GUI
 | W1       | 172.16.1.100 | Windows 10
 | W2       | 172.16.1.150 | Windows 10
-| MGMT2    | 
-| DFS1     |
-| DFS2     |
+| MGMT2    | Pick One | Ubuntu 20.04 Cloud Server |
+| DFS1     | Pick One | Server 2019 Core |
+| DFS2     | Pick one | Server 2019 Core |
 | util     | 172.16.1.15 |
