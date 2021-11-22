@@ -16,4 +16,4 @@
 | [[MGMT2]]    | Pick One | Ubuntu 20.04 Cloud Server |
 | [[DFS1]]     | Pick One | Server 2019 Core |
 | [[DFS2]]    | Pick one | Server 2019 Core |
-| [[util]]     | 172.16.1.15 |
+| [[util]]     | 172.16.1.15 | CentOS 7 |
