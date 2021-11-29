@@ -1,6 +1,4 @@
-# Final Project
-
-## Final Project VMs
+# Final Project Requirements
 
 | Requirement  | Description | Test |
 | -------------| ------------| -----|
