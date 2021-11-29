@@ -1,4 +1,4 @@
-Build Guide:<br/>
+## Build Guide:<br/>
 Step 1- Make sure your firewall is cabled properly. It needs to be on the same lan as the host machine. <br/>
 Step 2- Assign interfaces. Press 1 and go for it. Put in your mac addresses and assign wan as your em0 and your lan as your em1. Don't configure vlans unless you need to. Just hit enter when it asks for optional interface. If it just stops working afterwards and doesn't give you the ability to select an option again, wait 2 minutes then send ctrl+alt+delete. It seems to restart the system. Make sure to confirm that your previous settings are still in place when you reboot. Note that it will take like 5 minutes to reboot. <br/>
 Step 3- Set IP addresses. Hit 2 and fill out your wan address first and then your lan address. You don't need DHCP, IPV6 or HTTP (USE HTTPS). 
