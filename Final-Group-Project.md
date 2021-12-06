@@ -11,8 +11,8 @@
 | [[DC1]]      | 172.16.1.12 | Server 2019 Core
 | [[DC2]]      | 172.16.1.13 | Server 2019 Core
 | [[MGMT1]]    | 172.16.1.14 | Server 2019 GUI
-| [[W1]]       | 172.16.1.101 | Windows 10
-| [[W2]]       | 172.16.1.102 | Windows 10
+| [[W1]]       | 172.16.1.100-150 | Windows 10
+| [[W2]]       | 172.16.1.100-150 | Windows 10
 | [[MGMT2]]    | 172.16.1.18 | Ubuntu 20.04 Cloud Server |
 | [[DFS1]]     | 172.16.1.16 | Server 2019 Core |
 | [[DFS2]]     | 172.16.1.17 | Server 2019 Core |
