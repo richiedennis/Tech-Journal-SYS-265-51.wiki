@@ -1,0 +1,9 @@
+## Build Guide
+1. Run the `nmtui` command
+2. Select the 'Edit a connection' option in the menu
+3. Select the interface you want to configure
+4. Enter the IP address **with the subnet mask**. Note: If the subnet mask isn't entered it will enter one by default.
+5. Also enter a gateway and DNS servers as well as a search domain if applicable.
+6. Go back to the main menu and click activate a connection and deactivate and reactive the interface.
+7. At the menu again click on 'Set system hostname' and enter your hostname. 
+8. Reboot your system after for all changes to take effect. 
