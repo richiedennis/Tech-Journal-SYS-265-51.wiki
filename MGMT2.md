@@ -5,5 +5,6 @@
 3. Edit it to look something like this (NOTE: With your addresses):
 ![](https://github.com/richiedennis/Tech-Journal-SYS-265-51/blob/master/mgmt22.PNG)
 4. Run the command `sudo netplan apply` to make sure everything is set.
-
+5. To set the hostname with the following command: `sudo hostnamectl set-hostname newNameHere`
+6. Reboot the system and everything should be set!
 
