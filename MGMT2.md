@@ -7,4 +7,3 @@
 4. Run the command `sudo netplan apply` to make sure everything is set.
 5. To set the hostname with the following command: `sudo hostnamectl set-hostname newNameHere`
 6. Reboot the system and everything should be set!
-
