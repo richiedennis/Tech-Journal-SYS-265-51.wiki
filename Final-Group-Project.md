@@ -17,6 +17,3 @@
 | [[DFS1]]     | 172.16.1.16 | Server 2019 Core |
 | [[DFS2]]     | 172.16.1.17 | Server 2019 Core |
 | [[util]]     | 172.16.1.15 | CentOS 7 |
-
-## Tests
-
