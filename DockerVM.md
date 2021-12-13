@@ -18,7 +18,9 @@
 7. `sudo apt install docker-ce`
 8. Run `sudo systemctl restart docker` and then `sudo systemctl status docker` to ensure docker is installed and running. 
 
-## OwnCloud (run the following commands to get OwnCloud up and running):
-1. `sudo apt update && sudo apt upgrade`
-2. `sudo docker run -e OWNCLOUD_DOMAIN=localhost:8080 -p8080:8080 owncloud/server1`
-3. Navigate to docker01 on port 8080 and OwnCloud should be running on the domain. 
+## Gitea
+1. Create a new directory in docker.
+2. Within this directory compose the follow docker file: [File](https://github.com/richiedennis/Tech-Journal-SYS-265-51/blob/master/gitea-docker-compose.yml)
+3. `docker-compose up -d`
+4. On the MGMT1 box, browse to the docker box via port 3000 (you will have to open this with the firewall-cmd --add-port=3000/tcp) command.
+5. Gitea should be there waiting to be registered and installed!
