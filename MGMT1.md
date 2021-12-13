@@ -11,3 +11,8 @@
 9. In Active Directory Users and Computers, create two new users, first.lastname and first.lastname-adm. Add the -adm account to the Domain Admins group.
 10. Invoke the DNS Manager and create a reverse lookup zone.
 11. Create A and PTR records for all all the systems within the domain.
+
+## Domain Wallpapers
+1. Create a GPO in the Domain for this task
+2. Edit the GPO and expand **User Configuration, Policies, Administrative Templates, Desktop** and then click on Desktop
+3. Enable Desktop Wallpaper and add a directory of a picture you want as the wallpaper with the file directory name formatted like: \\MGMT1-FINAL\Folder\Picutre.jpg
